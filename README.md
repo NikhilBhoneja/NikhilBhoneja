@@ -1,7 +1,7 @@
 # 👋 Hey there, I'm **Nikhil Bhoneja**  
 
 Welcome to my world of **code, creativity, and continuous learning**. 🚀  
-I'm a passionate **Full Stack Java Developer** with a knack for building innovative, scalable, and performance-driven applications.  
+I'm a passionate **Full Stack Developer** with a knack for building innovative, scalable, and performance-driven applications.  
 
 ---
 
@@ -13,8 +13,8 @@ I'm a passionate **Full Stack Java Developer** with a knack for building innovat
 - **JavaScript**: The powerhouse for frontend interactivity and server-side development.  
 
 ### 🚀 **Frameworks & Libraries**  
-- **Backend**: Spring Boot, Hibernate, Node.js  
-- **Frontend**: Angular, HTML5, CSS3, Bootstrap  
+- **Backend**: Java, .NET, Spring Boot, Hibernate, Node.js,  
+- **Frontend**: Angular, React, HTML5, CSS3, Bootstrap  
 
 ### ☁️ **Cloud & DevOps**  
 - **AWS**: EC2, S3, Lambda – deploying and managing cloud-based apps.  
